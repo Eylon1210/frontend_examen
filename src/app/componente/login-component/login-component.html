@@ -1,0 +1,45 @@
+<div class="fondo">
+
+  <mat-card class="login-card">
+
+    <img src="foto.svg" class="foto" alt="foto">
+
+    <mat-card-content>
+
+      <form [formGroup]="loginForm" class="form-container" (ngSubmit)="onSubmit()">
+
+        <mat-form-field appearance="outline">
+          <mat-label>Username</mat-label>
+          <mat-icon matPrefix>person</mat-icon>
+          <input matInput formControlName="username" />
+          <mat-error>El username es obligatorio</mat-error>
+        </mat-form-field>
+
+
+        <mat-form-field appearance="outline">
+          <mat-label>Password</mat-label>
+          <mat-icon matPrefix>lock</mat-icon>
+          <input matInput [type]="ocultar ? 'password' : 'text'" formControlName="password" />
+          <button type="button" mat-icon-button matSuffix (click)="ocultar = !ocultar">
+            <mat-icon>{{ ocultar ? 'visibility_off' : 'visibility' }}</mat-icon>
+          </button>
+          <mat-error>El password es obligatorio</mat-error>
+        </mat-form-field>
+
+
+        @if (mensaje) {
+          <p class="mensaje">{{ mensaje }}</p>
+        }
+
+
+        <button type="submit" mat-flat-button class="boton-login">
+          LOGIN
+        </button>
+
+      </form>
+
+    </mat-card-content>
+
+  </mat-card>
+
+</div>

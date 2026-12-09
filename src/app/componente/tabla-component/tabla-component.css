@@ -1,0 +1,50 @@
+.reporte-container {
+  width: 100%;
+  padding: 20px;
+  box-sizing: border-box;
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+}
+
+
+.reporte-container h2 {
+  color: #005bbc;
+  text-align: center;
+  margin: 0 0 16px;
+}
+
+
+.tabla-reportes {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+
+.tabla-reportes thead {
+  background: #005bbc;
+  color: white;
+}
+
+
+.tabla-reportes th,
+.tabla-reportes td {
+  padding: 12px 10px;
+  text-align: left;
+}
+
+
+.tabla-reportes td {
+  border-bottom: 1px solid #e0e0e0;
+}
+
+
+.tabla-reportes tbody tr:nth-child(even) {
+  background: #f1f4f8;
+}
+
+
+.sin-datos {
+  text-align: center;
+  color: #888888;
+}

@@ -1,0 +1,16 @@
+<div class="dashboard">
+
+  <div class="columna-izquierda">
+    <app-grafico-component></app-grafico-component>
+  </div>
+
+
+  @if (esAdministrador()) {
+
+    <div class="columna-derecha">
+      <app-tabla-component></app-tabla-component>
+    </div>
+
+  }
+
+</div>

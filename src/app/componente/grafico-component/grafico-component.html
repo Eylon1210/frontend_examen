@@ -1,0 +1,19 @@
+<mat-card class="tarjeta">
+
+  <mat-card-title class="titulo">
+    Reporte gráfico
+  </mat-card-title>
+
+  <mat-card-content>
+
+    @if (lista.length === 0) {
+      <p class="sin-datos">No hay datos para este gráfico</p>
+    }
+
+    <div class="grafico" [hidden]="lista.length === 0">
+      <canvas id="barChart"></canvas>
+    </div>
+
+  </mat-card-content>
+
+</mat-card>

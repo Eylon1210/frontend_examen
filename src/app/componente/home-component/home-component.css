@@ -1,0 +1,14 @@
+.dashboard {
+  width: 90%;
+  margin: 24px auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(380px, 1fr));
+  gap: 24px;
+  align-items: start;
+}
+
+
+.columna-izquierda,
+.columna-derecha {
+  min-width: 0;
+}

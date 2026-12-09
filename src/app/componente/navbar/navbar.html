@@ -1,0 +1,30 @@
+@if (haySesion()) {
+
+  <mat-toolbar class="barra">
+
+    <button mat-icon-button [routerLink]="'/home'">
+      <mat-icon>home</mat-icon>
+    </button>
+
+
+    <span class="espacio"></span>
+
+
+    @if (esAdministrador()) {
+      <span class="dato">USERNAME: {{ username() }}</span>
+    }
+
+
+    @if (esGerente()) {
+      <span class="dato">USERNAME: {{ username() }}</span>
+      <span class="dato">ROL: {{ rol() }}</span>
+    }
+
+
+    <button mat-icon-button (click)="cerrarSesion()">
+      <mat-icon>power_settings_new</mat-icon>
+    </button>
+
+  </mat-toolbar>
+
+}

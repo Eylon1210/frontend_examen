@@ -1,0 +1,20 @@
+.barra {
+  background-color: #005bbc;
+  color: #ffffff;
+}
+
+
+.espacio {
+  flex: 1 1 auto;
+}
+
+
+.dato {
+  margin: 0 12px;
+  font-weight: 500;
+}
+
+
+button {
+  color: #ffd600;
+}

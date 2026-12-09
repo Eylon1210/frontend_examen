@@ -1,0 +1,35 @@
+<div class="reporte-container">
+
+  <h2>Reporte tabla</h2>
+
+  <table class="tabla-reportes">
+
+    <thead>
+      <tr>
+        <th>Tipo de ruta</th>
+        <th>Monto recaudado</th>
+        <th>Porcentaje</th>
+      </tr>
+    </thead>
+
+    <tbody>
+
+      @for (item of lista; track item.tipo) {
+        <tr>
+          <td>{{ item.tipo }}</td>
+          <td>{{ item.monto | number:'1.2-2' }}</td>
+          <td>{{ porcentaje(item.monto) | number:'1.2-2' }} %</td>
+        </tr>
+      } @empty {
+        <tr>
+          <td colspan="3" class="sin-datos">
+            No hay datos para esta tabla
+          </td>
+        </tr>
+      }
+
+    </tbody>
+
+  </table>
+
+</div>
